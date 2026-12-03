@@ -1,0 +1,50 @@
+categories:
+  - id: ai_ml
+    name: AI与机器学习
+    topics: [machine-learning, deep-learning, llm, large-language-models, ai, artificial-intelligence, neural-network, computer-vision, nlp, transformers, diffusion, agents, rag]
+    keywords: ["machine learning", "deep learning", "llm", "large language model", "neural network", "computer vision", "transformer"]
+  - id: web_frontend
+    name: Web前端
+    topics: [react, vue, angular, svelte, frontend, nextjs, nuxt, tailwind, css, javascript-framework, typescript]
+    keywords: ["react", "vue.js", "frontend", "front-end"]
+  - id: backend_infra
+    name: 后端与基础设施
+    topics: [backend, api, server, microservices, kubernetes, docker, cloud, distributed-systems, web-framework, nodejs, django, flask, spring]
+    keywords: ["web framework", "microservice", "kubernetes"]
+  - id: devtools
+    name: 开发工具
+    topics: [developer-tools, cli, devtools, code-editor, testing, build-tools, ci-cd, git, compiler, linter]
+    keywords: ["developer tool", "code editor", "testing framework"]
+  - id: mobile
+    name: 移动开发
+    topics: [android, ios, flutter, react-native, mobile, swift, kotlin]
+    keywords: ["android app", "ios app", "flutter"]
+  - id: data_db
+    name: 数据与数据库
+    topics: [database, data-science, big-data, analytics, sql, nosql, data-visualization, etl, pandas]
+    keywords: ["database", "data science", "data visualization"]
+  - id: security
+    name: 安全
+    topics: [security, cryptography, hacking, penetration-testing, privacy, cybersecurity, vulnerability]
+    keywords: ["security", "cryptography", "penetration"]
+  - id: blockchain
+    name: 区块链与Web3
+    topics: [blockchain, ethereum, bitcoin, web3, cryptocurrency, smart-contracts, defi, nft]
+    keywords: ["blockchain", "ethereum", "smart contract"]
+  - id: games_media
+    name: 游戏与多媒体
+    topics: [game, game-engine, graphics, video, audio, multimedia, unity, unreal-engine, 3d]
+    keywords: ["game engine", "video player"]
+  - id: learning
+    name: 学习资源
+    topics: [awesome, tutorial, learning, course, documentation, interview, roadmap, books, cheatsheet]
+    keywords: ["awesome list", "tutorial", "interview questions", "roadmap"]
+  - id: system_ops
+    name: 系统与运维
+    topics: [linux, operating-system, system, devops, monitoring, networking, embedded, iot, raspberry-pi]
+    keywords: ["operating system", "devops", "monitoring"]
+  - id: other
+    name: 其他
+    topics: []
+    keywords: []
+rules: "topics 优先命中 > 描述关键词 > 语言兜底（Python/JS/TS 默认先判 AI/Web/后端，再按 topics 纠正）；other 为未命中兜底"
